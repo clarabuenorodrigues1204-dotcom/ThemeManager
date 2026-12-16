@@ -4,11 +4,31 @@
 
 Arquivo principal responsável por iniciar a aplicação e controlar o fluxo de execução.
 
+Responsabilidades:
+
+- Executar o indexador de temas.
+- Encaminhar os dados para os menus de seleção.
+- Controlar o fluxo entre a escolha do tema e sua variação.
+- Aplicar o tema escolhido no VS Code.
+- Salvar as escolhas do usuário.
+
 ---
 
 ## dados/
 
-Contém os dados principais utilizados pelo sistema, como a lista de temas disponíveis.
+Contém os módulos responsáveis pela identificação e organização dos temas disponíveis no VS Code.
+
+Arquivos:
+
+- `indexador.py` → localiza as extensões instaladas no VS Code, lê seus arquivos `package.json` e identifica os temas disponíveis.
+
+Responsabilidades:
+
+- Localizar a pasta de extensões do VS Code.
+- Identificar extensões que disponibilizam temas.
+- Extrair informações dos temas, como `label`, `uiTheme` e `path`.
+- Agrupar as variações de acordo com suas respectivas extensões.
+- Retornar os dados organizados para utilização pela aplicação.
 
 ---
 
@@ -27,35 +47,10 @@ Arquivos:
 
 ## interface/
 
-Responsável pelo gerenciamento da interação com o usuário e armazenamento das variações dos temas.
-
-Exemplos:
-
-- Exibição das opções de variações.
-- Controle das escolhas relacionadas às variações.
-- Organização das variações disponíveis para cada tema.
-
----
-
-## json/
-
-Armazena arquivos de configuração utilizados pelo projeto.
-
-Exemplos:
-
-- `config.json` → salva o tema e a variação escolhidos pelo usuário.
-- `settings.json` → contém configurações relacionadas ao VS Code.
-
----
-
-## settings/
-
-Responsável pelo gerenciamento das configurações do ThemeManager e da integração com o VS Code.
+Responsável pelo gerenciamento da interação com o usuário.
 
 Contém as funções responsáveis por:
 
-- Ler o arquivo `config.json`.
-- Salvar alterações nas chaves `tema_atual` e `variacao_atual`, mantendo o controle das escolhas realizadas pelo usuário.
-- Ler o arquivo `settings.json` do VS Code.
-- Salvar alterações nas configurações do editor de código `Visual Studio Code `.
-- Alterar o tema do VS Code através da chave `workbench.colorTheme`.
+- Exibir o menu de temas disponíveis.
+- Exibir as variações pertencentes ao tema selecionado.
+- Receber
