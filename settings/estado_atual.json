@@ -1,5 +1,28 @@
 {
-    "tema_atual": "Cyberpunk",
-    "variacao_atual": "Activate SCARLET protocol (beta)",
+    "tema_atual": {
+        "name": "omthemes",
+        "variacoes": [
+            {
+                "label": "OM Theme (Default Dracula Italic)",
+                "uiTheme": "vs-dark",
+                "path": "./theme/omtheme.json"
+            },
+            {
+                "label": "OM Theme (Night Owl Italic)",
+                "uiTheme": "vs-dark",
+                "path": "./theme/omtheme-nightOwlItalic.json"
+            },
+            {
+                "label": "OM Theme (No Italic)",
+                "uiTheme": "vs-dark",
+                "path": "./theme/omtheme-noItalic.json"
+            }
+        ]
+    },
+    "variacao_atual": {
+        "label": "OM Theme (Night Owl Italic)",
+        "uiTheme": "vs-dark",
+        "path": "./theme/omtheme-nightOwlItalic.json"
+    },
     "salvar_ultima_variacao": true
 }

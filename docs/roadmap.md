@@ -1,16 +1,16 @@
 # Roadmap - ThemeManager
 
-Plano de evolução do projeto e suas principais funcionalidades.
+Registro da evolução do projeto e das funcionalidades desenvolvidas ao longo de sua construção.
 
 ---
 
 # Versão 1.0 — Primeira versão funcional
 
-## Objetivo:
+## Objetivo
 
 Criar a primeira versão funcional do gerenciador de temas.
 
-## Concluído:
+## Concluído
 
 - Criar painel de interação no terminal.
 - Exibir lista de temas disponíveis.
@@ -21,81 +21,50 @@ Criar a primeira versão funcional do gerenciador de temas.
 
 ---
 
-# Versão 1.1 — Integração com VS Code
+# Integração com o Visual Studio Code
 
-## Objetivo:
+## Objetivo
 
 Permitir que o programa altere automaticamente as configurações do VS Code.
 
-## Em desenvolvimento:
+## Concluído
 
-- Ler o arquivo `settings.json`.
+- Ler o arquivo `settings.json` do VS Code.
 - Localizar a chave `workbench.colorTheme`.
 - Aplicar o tema escolhido automaticamente.
 - Salvar alterações no arquivo de configuração.
-- Criar sistema de backup das configurações originais.
+- Criar arquivo interno para registrar o último tema e a última variação selecionados.
 
 ---
 
-# Versão 1.2 — Organização e qualidade do código
+# Organização e qualidade do código
 
-## Objetivo:
+## Objetivo
 
 Melhorar a estrutura interna do projeto e facilitar sua manutenção.
 
-## Planejado:
+## Concluído
 
-- Organizar melhor a arquitetura do projeto.
+- Organizar a arquitetura do projeto.
 - Separar responsabilidades entre módulos.
-- Padronizar nomes de arquivos e variáveis em inglês.
-- Melhorar tratamento de erros.
-- Criar testes automatizados.
-- Melhorar documentação.
+- Padronizar nomes de arquivos e variáveis.
+- Melhorar a organização dos dados.
+- Atualizar a documentação do projeto.
 
 ---
 
-# Versão 1.3 — Indexador automático de temas
+# Indexador automático de temas
 
-## Objetivo:
+## Objetivo
 
 Detectar automaticamente os temas instalados no VS Code.
 
-## Planejado:
+## Concluído
 
 - Utilizar `pathlib` para acessar diretórios.
-- Localizar extensões instaladas.
-- Ler arquivos de configuração das extensões.
+- Localizar extensões instaladas no VS Code.
+- Ler arquivos `package.json` das extensões.
 - Identificar extensões que possuem temas.
-- Criar lista automática de temas disponíveis.
-
----
-
-# Versão 1.4 — Interface gráfica
-
-## Objetivo:
-
-Substituir o terminal por uma interface visual.
-
-## Planejado:
-
-- Criar interface gráfica.
-- Exibir temas disponíveis visualmente.
-- Permitir aplicação de temas por botões.
-- Melhorar experiência do usuário.
-
----
-
-# Versão 2.0 — Aplicação completa
-
-## Objetivo final:
-
-Transformar o ThemeManager em uma ferramenta completa para gerenciamento de temas do VS Code.
-
-## Planejado:
-
-- Sistema completo de gerenciamento de temas.
-- Interface amigável.
-- Backup e restauração de configurações.
-- Configurações personalizadas.
-- Preparação para possível extensão do VS Code.
-- Publicação da versão estável.
+- Extrair informações dos temas disponíveis.
+- Organizar as variações de cada tema.
+- Gerar automaticamente a lista de temas disponíveis para seleção
